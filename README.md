@@ -21,10 +21,10 @@ Swipe through experiences (castles, forests, medieval markets, ice skating…) a
 ---
 
 ### 🛠️ Tech stack
-- **Languages:** Python, SQL
-- **Backend:** FastAPI, REST APIs, Pydantic
+- **Languages:** Python, SQL, Java, C++
+- **Backend:** FastAPI, REST APIs, PyQT
 - **DevOps:** Docker, Docker Compose, GitHub Actions, Azure Pipelines, OpenTofu, Helm, Argo CD
-- **Data & ML:** data processing, data science, machine learning, image processing, MLflow, data visualisation, web scraping
+- **Data & ML:** Data processing, data science, machine learning, image processing, MLflow, data visualisation, web scraping
 
 ---
 
