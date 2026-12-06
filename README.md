@@ -1,22 +1,31 @@
 # Hi, I'm Saakshi 👋
 
-### Backend Engineer | Aspiring AI Product Manager
-I specialize in building robust backend systems and am currently focused on bridging the gap between **Data Engineering** and **AI-driven Products**. 
+### Backend & DevOps Engineer
+I build backend services and the pipelines that test, ship and run them, from FastAPI services and Docker images to CI/CD with GitHub Actions. My background is in data: data processing, data science, machine learning and image processing.
 
 ---
 
-### 🚀 What I'm Building Personal Projects
-- **Project 1:** *Web Scrapping Event data - dates & deadlines*
+### 🚀 Featured project
 
-### 🚀 What I'm Building (8-Week Portfolio Sprint)
-- **Project 1:** [AI Feedback Analyzer](link-to-repo) - Automating product insights using LLMs.
-- **Project 2:** *Competitive Intel Agent (Coming Soon)*
-- **Project 3:** *User Churn Pipeline on Databricks (Coming Soon)*
+#### 🎄 [MarketMatch](https://github.com/saakshi077/Christmas-market-match): find your kind of Christmas market
+Swipe through experiences (castles, forests, medieval markets, ice skating…) and get matched to real German Christmas markets with 2026 dates.
 
-### 🛠️ Tech Stack & Learning Journey
-- **Languages:** Python (Primary), SQL
-- **AI/Data:** Gemini 2.0 Flash, FastAPI, LangChain, Databricks (In-Progress)
-- **Core:** Backend Systems, API Architecture
+- **Live app:** [saakshi077.github.io/Christmas-market-match](https://saakshi077.github.io/Christmas-market-match/)
+- **Backend:** FastAPI service with health and readiness endpoints, input validation and 38 tests
+- **Containers:** Docker images for the API and an nginx frontend, run together with Docker Compose
+- **CI/CD:** GitHub Actions: tests → image builds → smoke test, plus automatic deployment to GitHub Pages
+- **Data:** a scraping pipeline (Wikidata, Wikipedia, OpenStreetMap, official websites) and 42 markets with researched 2026 data
 
+**Next on this project:** Kubernetes with Helm and Argo CD, plus Prometheus and Grafana monitoring.
+
+---
+
+### 🛠️ Tech stack
+- **Languages:** Python, SQL
+- **Backend:** FastAPI, REST APIs, Pydantic
+- **DevOps:** Docker, Docker Compose, GitHub Actions, Azure Pipelines, OpenTofu, Helm, Argo CD
+- **Data & ML:** data processing, data science, machine learning, image processing, MLflow, data visualisation, web scraping
+
+---
 
 📫 [LinkedIn](https://www.linkedin.com/in/saakshi077/)
